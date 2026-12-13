@@ -1,0 +1,14 @@
+{
+  "name": "shashank-dixit-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "node src/serve.js",
+    "test": "node src/build.js && node --test tests/*.test.js"
+  }
+}
