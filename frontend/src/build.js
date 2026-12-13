@@ -44,7 +44,31 @@ function layout(title, description, content, project = false) {
 const about = `<section id="about"><div class="wrap hero">
  <div class="intro"><div class="location">${icon('map-pin')} Gwalior, India</div>
  <h1>Shashank Dixit<span>.</span><em>AI Engineer</em></h1>
- <p>I build AI systems for language, search and forecasting. I’m pursuing my M.S. in Data Science &amp; Artificial Intelligence at <strong>IIIT Gwalior</strong>.</p>
+ <p>
+  I’m <strong>Shashank Dixit</strong>, an AI Engineer pursuing an
+  M.S. in Data Science and Artificial Intelligence at
+  <strong>IIIT Gwalior</strong>.
+  My background in Mathematics, Statistics, and Computer Science
+  provides a strong foundation for developing data-driven solutions.
+</p>
+
+<p>
+  My technical interests span Machine Learning, Deep Learning,
+  NLP, Generative AI, and Multi-Agent Systems.
+  I build end-to-end AI applications, with a particular focus on
+  retrieval-augmented generation, intelligent automation,
+  and predictive modeling.
+</p>
+
+<p>
+  My engineering approach is grounded in
+  <strong>first-principles thinking</strong>, systematic experimentation,
+  and rigorous evaluation.
+  I’m particularly interested in translating emerging AI research
+  into reliable, measurable, and scalable applications.
+  I aspire to contribute to the development of intelligent systems
+  that address complex challenges across industries.
+</p>
  <div class="actions"><a class="btn primary" href="#projects">View projects ${icon('arrow-down')}</a><a class="btn secondary" href="${resume}" download>${icon('download')} Download résumé</a></div>
  ${social}</div>
  <div class="figure">

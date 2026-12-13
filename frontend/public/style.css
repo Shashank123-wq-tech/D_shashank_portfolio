@@ -1184,3 +1184,13 @@ dd:last-child {
     transition: none !important;
   }
 }
+.hero p + p {
+    margin-top: 14px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.75;
+    max-width: 620px;
+    text-align: left;
+}
