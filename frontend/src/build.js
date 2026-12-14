@@ -45,7 +45,7 @@ const about = `<section id="about"><div class="wrap hero">
  <div class="intro"><div class="location">${icon('map-pin')} Gwalior, India</div>
  <h1>Shashank Dixit<span>.</span><em>AI Engineer</em></h1>
  <p>
-  I’m <strong>Shashank Dixit</strong>, an AI Engineer pursuing an
+  I’m <strong>Shashank Dixit</strong>, an Aspiring AI Engineer pursuing an
   M.S. in Data Science and Artificial Intelligence at
   <strong>IIIT Gwalior</strong>.
   My background in Mathematics, Statistics, and Computer Science
